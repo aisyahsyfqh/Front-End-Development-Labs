@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fffafc;
+}
+
+/* Header */
+header {
+  background: #ff8fab;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Navbar */
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+/* Main */
+main {
+  padding: 1rem;
+}
+
+/* Card (same macam event-card) */
+.card {
+  background: #ffe5ec;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #ff8fab;
+  color: white;
+  padding: 1rem;
+}
+
+/* 🔥 MEDIA QUERY (SAMA EXACT CONCEPT) */
+@media (min-width: 600px) {
+  main {
+    display: flex;
+    gap: 1rem;
+  }
+
+  .card {
+    flex: 1;
+  }
+}
