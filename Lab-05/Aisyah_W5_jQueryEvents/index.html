@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Box with jQuery Events</title>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ffe4ec, #fff5f7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Main Board */
+        .board {
+            background: white;
+            width: 450px;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(128, 0, 64, 0.2);
+        }
+
+        h1 {
+            color: #800040;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #663344;
+            margin-bottom: 20px;
+        }
+
+        /* Interactive Box */
+        #box {
+            width: 180px;
+            height: 180px;
+            background: linear-gradient(to bottom right, #d98ca3, #c08081);
+            margin: 20px auto;
+            border-radius: 20px;
+            border: none;
+            box-shadow: 0 8px 20px rgba(128, 0, 64, 0.25);
+            transition: 0.3s;
+        }
+
+        /* Button Section */
+        .btn-group {
+            margin-top: 20px;
+        }
+
+        button {
+            background: #800040;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            margin: 5px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #a64d79;
+        }
+
+        /* Status Text */
+        #status {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #800040;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="board">
+
+        <h1>Interactive jQuery Box</h1>
+
+        <p>
+            Click, hover, or double-click the box to see different effects.
+        </p>
+
+        <!-- Box -->
+        <div id="box"></div>
+
+        <!-- Buttons -->
+        <div class="btn-group">
+            <button id="colorBtn">Change Color</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+
+        <!-- Status -->
+        <div id="status">
+            Waiting for action...
+        </div>
+
+    </div>
+
+    <!-- Link JS File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
