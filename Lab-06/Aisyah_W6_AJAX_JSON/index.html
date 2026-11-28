@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Directory</title>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ffe4ec, #fff7fa);
+            min-height: 100vh;
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #6d214f;
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #b3396b;
+            margin-bottom: 35px;
+            font-size: 18px;
+        }
+
+        #search {
+            width: 100%;
+            max-width: 450px;
+            display: block;
+            margin: auto;
+            margin-bottom: 40px;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 15px;
+            outline: none;
+            font-size: 16px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        #studentContainer {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.02);
+        }
+
+        .top-bar {
+            height: 12px;
+            background: linear-gradient(to right, #6d214f, #ff9ec4);
+        }
+
+        .content {
+            padding: 25px;
+        }
+
+        .student-name {
+            font-size: 26px;
+            font-weight: 600;
+            color: #6d214f;
+            margin-bottom: 10px;
+        }
+
+        .course {
+            color: #c44569;
+            margin-bottom: 18px;
+            font-size: 17px;
+        }
+
+        .info {
+            color: #666;
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+        .cgpa {
+            margin-top: 18px;
+            display: inline-block;
+            background: #ffe4ec;
+            color: #6d214f;
+            padding: 10px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>KMA Student CGPA List</h1>
+
+    <p class="subtitle">
+        Display JSON Data using AJAX & jQuery
+    </p>
+
+    <input type="text" id="search" placeholder="Search student name...">
+
+    <div id="studentContainer"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

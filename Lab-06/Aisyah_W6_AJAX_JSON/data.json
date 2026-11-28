@@ -1,0 +1,61 @@
+{
+  "students": [
+
+    {
+      "name": "Aisyah Syafiqah",
+      "course": "Mobile Computing",
+      "age": 24,
+      "cgpa": 3.99
+    },
+
+    {
+      "name": "Alia Idayu",
+      "course": "Mobile Computing",
+      "age": 21,
+      "cgpa": 3.88
+    },
+
+    {
+      "name": "Nurul Aifa",
+      "course": "Mobile Computing",
+      "age": 21,
+      "cgpa": 3.60
+    },
+
+    {
+      "name": "Ainin Sofiya",
+      "course": "Mobile Computing",
+      "age": 24,
+      "cgpa": 3.70
+    },
+
+    {
+      "name": "Athirah Syaziah",
+      "course": "Mobile Computing",
+      "age": 24,
+      "cgpa": 3.95
+    },
+
+    {
+      "name": "Ameera Balqis",
+      "course": "Mobile Computing",
+      "age": 23,
+      "cgpa": 3.70
+    },
+
+    {
+      "name": "Siti Azrina",
+      "course": "Mobile Computing",
+      "age": 24,
+      "cgpa": 3.71
+    },
+
+    {
+      "name": "Afiqah Iffah",
+      "course": "Mobile Computing",
+      "age": 23,
+      "cgpa": 3.78
+    }
+
+  ]
+}
